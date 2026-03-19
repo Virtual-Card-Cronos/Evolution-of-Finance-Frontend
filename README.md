@@ -20,17 +20,49 @@ A modern, full-stack Next.js application for purchasing virtual gift cards from 
 - 💾 **Database Support** - Neon PostgreSQL with Drizzle ORM
 - 🔄 **Demo Mode** - Works without database for quick testing
 
+## 📸 Screenshots
+
+### Homepage & Hero Section
+
+The landing page features a gradient hero banner with call-to-action, followed by value propositions highlighting instant delivery, secure payment, and wide selection.
+
+![Homepage](./img/frontend1.png)
+
+### Browse & Explore Gift Cards
+
+Popular gift cards are displayed in an animated grid layout with category filtering, allowing users to search and filter across shopping, entertainment, gaming, food & dining, music, and transportation categories.
+
+![Gift Cards Grid](./img/frontend2.png)
+
+### Product Detail & Purchase Flow
+
+Detailed product view with amount selection, quantity adjustment, and real-time total calculation. Features secure payment indicators and transparent order confirmation.
+
+![Product Detail](./img/frontend3.png)
+
+### Shopping Cart Management
+
+Full-featured shopping cart with order summary, quantity controls, and checkout flow. Includes developer preferences settings and order totals with processing fees.
+
+![Shopping Cart](./img/frontend4.png)
+
+### Category Filtering & Discovery
+
+Advanced search and category filtering interface enabling users to discover gift cards across multiple categories with real-time results display.
+
+![Category Filter](./img/frontend5.png)
+
 ## 🛠️ Tech Stack
 
-| Category | Technology |
-|----------|------------|
-| **Framework** | Next.js 16+ with App Router |
-| **Language** | TypeScript 5.9+ |
-| **Styling** | Tailwind CSS 3.4+ |
-| **Animations** | anime.js 4.2+ |
-| **Database** | Neon (Serverless PostgreSQL) |
-| **ORM** | Drizzle ORM |
-| **State** | React Context API |
+| Category       | Technology                   |
+| -------------- | ---------------------------- |
+| **Framework**  | Next.js 16+ with App Router  |
+| **Language**   | TypeScript 5.9+              |
+| **Styling**    | Tailwind CSS 3.4+            |
+| **Animations** | anime.js 4.2+                |
+| **Database**   | Neon (Serverless PostgreSQL) |
+| **ORM**        | Drizzle ORM                  |
+| **State**      | React Context API            |
 
 ## 🚀 Quick Start
 
@@ -44,34 +76,39 @@ A modern, full-stack Next.js application for purchasing virtual gift cards from 
 ### Installation
 
 1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Virtual-Card-Cronos/Evolution-of-Finance.git
-   cd Evolution-of-Finance/front_end
-   ```
+
+    ```bash
+    git clone https://github.com/Virtual-Card-Cronos/Evolution-of-Finance.git
+    cd Evolution-of-Finance/front_end
+    ```
 
 2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+
+    ```bash
+    npm install
+    ```
 
 3. **Set up environment variables** (Optional - for database features)
-   ```bash
-   # Copy the example environment file
-   cp .env.example .env.local
-   
-   # Edit .env.local and add your Neon database URL
-   # DATABASE_URL=postgresql://user:password@host.neon.tech/dbname?sslmode=require
-   ```
+
+    ```bash
+    # Copy the example environment file
+    cp .env.example .env.local
+
+    # Edit .env.local and add your Neon database URL
+    # DATABASE_URL=postgresql://user:password@host.neon.tech/dbname?sslmode=require
+    ```
 
 4. **Push database schema** (Only if using database)
-   ```bash
-   npm run db:push
-   ```
+
+    ```bash
+    npm run db:push
+    ```
 
 5. **Start the development server**
-   ```bash
-   npm run dev
-   ```
+
+    ```bash
+    npm run dev
+    ```
 
 6. **Open in browser**
    Navigate to [http://localhost:3000](http://localhost:3000)
@@ -79,6 +116,7 @@ A modern, full-stack Next.js application for purchasing virtual gift cards from 
 ### Demo Mode (No Database Required)
 
 The app runs in demo mode by default if no `DATABASE_URL` is configured:
+
 - Cart data is stored in memory
 - All features work without external dependencies
 - Data resets on server restart
@@ -128,52 +166,52 @@ front_end/
 
 ## 📜 Available Scripts
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server with hot reload |
-| `npm run build` | Build for production |
-| `npm start` | Start production server |
-| `npm run lint` | Run ESLint for code quality |
-| `npm run db:generate` | Generate database migrations |
-| `npm run db:migrate` | Run database migrations |
-| `npm run db:push` | Push schema changes to database |
-| `npm run db:studio` | Open Drizzle Studio (DB GUI) |
+| Command               | Description                              |
+| --------------------- | ---------------------------------------- |
+| `npm run dev`         | Start development server with hot reload |
+| `npm run build`       | Build for production                     |
+| `npm start`           | Start production server                  |
+| `npm run lint`        | Run ESLint for code quality              |
+| `npm run db:generate` | Generate database migrations             |
+| `npm run db:migrate`  | Run database migrations                  |
+| `npm run db:push`     | Push schema changes to database          |
+| `npm run db:studio`   | Open Drizzle Studio (DB GUI)             |
 
 ## 🎬 Animation System
 
 The project uses **anime.js** for performant animations. Animation utilities are organized in:
 
 - **`lib/animations.ts`** - Core animation functions
-  - `fadeIn()`, `fadeOut()` - Fade animations
-  - `scaleIn()`, `pulse()` - Scale animations
-  - `slideInLeft()`, `slideInRight()` - Slide animations
-  - `staggerFadeIn()`, `staggerScaleIn()` - Staggered animations
-  - `animateHeroSection()` - Hero entrance
-  - `animateNumber()` - Counter animations
+    - `fadeIn()`, `fadeOut()` - Fade animations
+    - `scaleIn()`, `pulse()` - Scale animations
+    - `slideInLeft()`, `slideInRight()` - Slide animations
+    - `staggerFadeIn()`, `staggerScaleIn()` - Staggered animations
+    - `animateHeroSection()` - Hero entrance
+    - `animateNumber()` - Counter animations
 
 - **`hooks/useAnimation.ts`** - React hooks
-  - `useFadeIn()` - Fade-in on mount
-  - `useScaleIn()` - Scale-in on mount
-  - `useStaggerAnimation()` - Staggered children
-  - `useHeroAnimation()` - Hero section
-  - `useHoverScale()` - Hover effects
-  - `useScrollAnimation()` - Scroll-triggered
+    - `useFadeIn()` - Fade-in on mount
+    - `useScaleIn()` - Scale-in on mount
+    - `useStaggerAnimation()` - Staggered children
+    - `useHeroAnimation()` - Hero section
+    - `useHoverScale()` - Hover effects
+    - `useScrollAnimation()` - Scroll-triggered
 
 ### Example Usage
 
 ```tsx
-import { useHeroAnimation, useFadeIn } from '@/hooks/useAnimation';
+import { useHeroAnimation, useFadeIn } from "@/hooks/useAnimation";
 
 function MyComponent() {
-  const { ref: heroRef } = useHeroAnimation();
-  const { ref: contentRef } = useFadeIn({ delay: 200 });
-  
-  return (
-    <section ref={heroRef}>
-      <h1>Welcome</h1>
-      <div ref={contentRef}>Animated content</div>
-    </section>
-  );
+    const { ref: heroRef } = useHeroAnimation();
+    const { ref: contentRef } = useFadeIn({ delay: 200 });
+
+    return (
+        <section ref={heroRef}>
+            <h1>Welcome</h1>
+            <div ref={contentRef}>Animated content</div>
+        </section>
+    );
 }
 ```
 
@@ -193,11 +231,13 @@ Toggle theme using the moon/sun icon in the navigation header.
 The shopping cart supports two modes:
 
 ### Database Mode (Production)
+
 - Requires `DATABASE_URL` environment variable
 - Persists across sessions and restarts
 - Uses Neon PostgreSQL with Drizzle ORM
 
 ### In-Memory Mode (Demo)
+
 - No configuration required
 - Data resets on server restart
 - Perfect for local development and demos
@@ -236,40 +276,42 @@ Edit `lib/giftCardData.ts`:
 
 ```typescript
 export const giftCardsData: GiftCard[] = [
-  // Add new card
-  {
-    id: 13,
-    name: "Disney+",
-    category: "Entertainment",
-    image: "🏰",
-    minValue: 25,
-    maxValue: 200,
-    featured: true,
-    description: "Stream Disney movies and shows!",
-  },
-  // ... existing cards
+    // Add new card
+    {
+        id: 13,
+        name: "Disney+",
+        category: "Entertainment",
+        image: "🏰",
+        minValue: 25,
+        maxValue: 200,
+        featured: true,
+        description: "Stream Disney movies and shows!",
+    },
+    // ... existing cards
 ];
 ```
 
 ### Creating New Animations
 
 1. Add to `lib/animations.ts`:
+
 ```typescript
 export function myAnimation(targets: string) {
-  return anime({
-    targets,
-    opacity: [0, 1],
-    duration: 500,
-  });
+    return anime({
+        targets,
+        opacity: [0, 1],
+        duration: 500,
+    });
 }
 ```
 
 2. Or create a hook in `hooks/useAnimation.ts`:
+
 ```typescript
 export function useMyAnimation() {
-  const ref = useRef<HTMLDivElement>(null);
-  // ... implementation
-  return ref;
+    const ref = useRef<HTMLDivElement>(null);
+    // ... implementation
+    return ref;
 }
 ```
 
@@ -280,6 +322,22 @@ ISC License - see [LICENSE](LICENSE) for details.
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📞 Support
+
+- Create an issue for bug reports
+- Use discussions for questions
+- Check FAQ at `/faq` for common questions
+
+---
+
+Built with ❤️ using Next.js and anime.js
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/amazing-feature`)
